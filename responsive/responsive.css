@@ -1,0 +1,193 @@
+/* Medium Screens (Tablets) */
+@media (max-width: 1000px) {
+  .nav-tab {
+    display: none !important;
+  }
+  #menu-btn {
+    display: inline-block;
+  }
+
+  nav {
+    padding: 1.5rem 1rem;
+  }
+
+  #search-overlay img {
+    top: 20px;
+    left: 30px;
+    width: 130px;
+  }
+
+  #close-search {
+    top: 25px;
+    right: 35px;
+    font-size: 35px;
+  }
+
+  .search-box input {
+    width: 260px;
+  }
+
+  .search-box button {
+    padding: 8px 20px;
+  }
+
+  #side-menu {
+    width: 250px;
+  }
+
+  /* WHY CHOOSE SECTION */
+  .choose-section {
+    padding: 60px 0;
+  }
+  .choose-section h2 {
+    text-align: center;
+  }
+  .choose-section p,
+  .btn-learn {
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+  }
+  .choose-section-imgbox {
+    margin-left: 60px;
+  }
+}
+
+/*  Small Screens (Mobiles) */
+@media (max-width: 600px) {
+  nav img {
+    height: 40px;
+  }
+
+  #menu-btn {
+    font-size: 20px;
+  }
+
+  #search-btn {
+    font-size: 20px;
+  }
+
+  #search-overlay img {
+    width: 100px;
+    top: 15px;
+    left: 20px;
+  }
+
+  #close-search {
+    top: 20px;
+    right: 25px;
+    font-size: 30px;
+  }
+
+  .shadow-lg{
+    box-shadow: none !important;
+  }
+  .search-box input {
+    width: 200px;
+    font-size: 14px;
+  }
+
+  .search-box button {
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+
+  #side-menu {
+    width: 220px;
+  }
+
+  #side-menu ul li {
+    margin-top: 10px;
+  }
+  .choose-section-imgbox {
+    margin-left: 0px;
+  }
+}
+/* MOBILE (max 600px) */
+@media (max-width:600px){
+  .hero{
+    height:auto;
+    padding-bottom:60px;
+  }
+  .slide{
+    position:relative;
+    flex-direction:column;
+    padding:0 20px;
+    display:none;
+  }
+  .slide.active{
+    display:flex;
+  }
+  .slide .content-col{
+    width:100%;
+    padding:20px;
+    border-radius:20px;
+    margin-bottom:20px;
+  }
+  .slide .image-col{
+    width:100%;
+    border-left:none;
+    box-shadow:none;
+  }
+  .slide .hero-img{
+    width:100%;
+    height:260px;
+    margin-left:0;
+    border-radius:20px;
+    object-fit:cover;
+  }
+  .left-numbers{
+    display:flex;
+    position:relative;
+    top:auto;
+    left:auto;
+    transform:none;
+    margin-bottom:20px;
+    gap:20px;
+    justify-content:center;
+  }
+}
+/* TABLET (600px - 1000px) */
+@media (min-width:600px) and (max-width:1000px){
+  .hero{
+    height:450px;
+  }
+
+  .slide{
+    display:none;
+  }
+  .slide.active{
+    display:flex;
+  }
+
+  .content-box h1{
+    font-size:48px;
+  }
+  .content-box p{
+    font-size:14px;
+  }
+   #numsWrap{
+    display: none !important;
+
+    /* background-color: none; */
+  }
+}
+
+/* ALL SMALL DEVICES (max 992px) general slider fix */
+@media (max-width:992px){
+  .slide{
+    left:0 !important;
+    opacity:1 !important;
+    transform:none !important;
+    transition:none !important;
+  }
+}
+
+@media (min-width: 1000px) {
+        nav {
+        padding: none !important;
+    }
+    .shadow-lg {
+    box-shadow: none !important;
+}
+}

@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hospital Health Care Center</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="responsive/style.css">
+    <link rel="stylesheet" href="responsive/responsive.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        *{
+            text-decoration: none !important
+            
+        }
+          #bgimg{
+             background-image: url(IMG/breadcrumb-bg\ \(2\).png);
+             padding-top: 90px;
+             padding-bottom: 90px;
+             margin-bottom: 100px;
+            }
+            .heading-ser{
+                color:#003367;
+            }
+            .ser-home a{
+            color: gray;
+            }
+            .ser-home :hover{
+                color: #ff8686;
+            }
+             .ser-neuro{
+                margin-bottom: 100px;
+             }
+            .ser-neuro h1{
+               color:#003367;
+               padding-bottom: 20px;
+            }
+            .ser-neuro p{
+                color: gray;
+                 padding-bottom: 20px;
+                 font-size: 20px;
+
+            }
+            
+            .ser-neuro button{
+                font-size: 18px;
+            width: 200px;
+            height: 55px;
+            color: white;
+           background-color:rgba(255, 134, 134, 0.9);
+          box-shadow: rgba(204, 102, 102, 0.9) 0px 5px 15px;
+           border: none;
+           border-radius: 50px;
+        }
+      
+
+          .appointment-section {
+      max-width: 1100px;
+      margin: 60px auto;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      padding: 40px;
+    }
+
+    .appointment-section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #0f2b5c;
+      font-weight: 600;
+    }
+
+    .doctor-card {
+      border: none;
+      border-radius: 15px;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .doctor-card img {
+      border-radius: 15px;
+      width: 100%;
+      height: auto;
+    }
+
+    .doctor-card h5 {
+      margin-top: 15px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .doctor-card p {
+      color: #777;
+      margin: 0;
+    }
+
+    .form-control, .form-select {
+      background-color: #e9eef1;
+      border: none;
+      border-radius: 25px;
+      padding: 12px 20px;
+    }
+
+    .btn-appointment {
+      background-color: #ff7f7f;
+      border: none;
+      border-radius: 25px;
+      padding: 12px 40px;
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .btn-appointment:hover {
+      background-color: #ff6161;
+    }
+
+
+            
+    </style>
+  </head>
+  <body>
+    <!-- header container start -->
+    <header class="container-fluid">
+      <nav
+        class="container py-4 d-flex justify-content-between fs-5 align-items-center">
+        <!-- logo -->
+        <div>
+          <a href="#"> <img src="./IMG/logo.png" alt="LOGO"
+              height="50" /></a>
+        </div>
+
+        <!-- nav tabs -->
+        <div class="w-50 nav-tab d-none d-md-block nav-tab">
+          <ul class="d-flex justify-content-around list-unstyled m-0">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="Services.html">Services</a></li>
+            <li><a href="#">Pages</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- icons -->
+        <div>
+          <a href="#" id="search-btn"><i
+              <a href="#" id="menu-btn"><i
+                class="fa-solid fa-bars-staggered"></i></a>
+          </div>
+        </nav>
+      </header>
+      <!-- header container end -->
+      <section>
+        <div class="container-fluid border " id="bgimg" data-aos="zoom-in"
+          data-aos-duration="1500">
+          <div class="container">
+            <div class="col-12">
+              <h1 class="heading-ser">Our Services</h1>
+              <span class="ser-home">
+                <a href="index.html">Home</a> <a
+                  href="Services.html">/Service</a>
+              </span>
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+      <section>
+        <div class="container-xl ser-neuro">
+          <div class="row">
+            <div class="col-md-6 mt-5 sec2 order-2 order-md-1"
+              data-aos="zoom-in"
+              data-aos-duration="1500">
+              <h1>Neurology</h1>
+              <p>
+                Neurology is the branch of medicine that studies the nervous
+                system. <br>
+
+                It focuses on the brain, spinal cord, and nerves.
+
+                Neurologists diagnose <br> and treat disorders affecting these
+                areas.
+
+                Common neurological diseas <br>es include epilepsy, stroke, and
+                Parkinson’s disease.
+
+              </p>
+              <button type="button">Learn More</button>
+            </div>
+            <div class="col-md-6 order-1">
+              <img src="IMG/neurology copy.png" alt data-aos="zoom-in"
+                data-aos-duration="1500">
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <section>
+        <div class="container-xl ser-neuro">
+          <div class="row">
+
+            <div class="col-md-6 order-1">
+              <img src="IMG/04.png" width="90%" alt data-aos="zoom-in"
+                data-aos-duration="1500">
+
+            </div>
+            <div class="col-md-6 mt-5 sec2 order-2 order-md-1"
+              data-aos="zoom-in"
+              data-aos-duration="1500">
+              <h1>Dental</h1>
+              <p>
+                A dental doctor, or dentist, specializes in caring for teeth and
+                oral health.
+
+                They diagnose, treat, and prevent problems like cavities, gum
+                disease, and tooth decay.
+
+                Dentists perform procedures such as fillings, cleanings,
+                extractions, and root canals.
+
+                They educate patients about proper brushing, flossing, and oral
+                hygiene habits.
+
+              </p>
+              <button type="button">Learn More</button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <section>
+        <div class="container-xl ser-neuro">
+          <div class="row">
+            <div class="col-md-6 mt-5 sec2 order-2 order-md-1"
+              data-aos="zoom-in"
+              data-aos-duration="1500">
+              <h1>Cardiovascular</h1>
+              <p>
+                A cardiovascular doctor, also called a cardiologist, specializes
+                in heart and blood vessel diseases.
+
+                They diagnose and treat conditions like heart attacks,
+                hypertension, and arrhythmias.
+
+                Cardiologists use tests such as ECG, echocardiograms, and stress
+                tests to assess heart health.
+
+              </p>
+              <button type="button">Learn More</button>
+            </div>
+            <div class="col-md-6 order-1">
+              <img src="IMG/03 copy.png" alt data-aos="zoom-in"
+                data-aos-duration="1500">
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section>
+        <div class="container-xl ser-neuro">
+          <div class="row">
+
+            <div class="col-md-6 order-1">
+              <img src="IMG/01 copy.png" alt data-aos="zoom-in"
+                data-aos-duration="1500">
+
+            </div>
+            <div class="col-md-6 mt-5 sec2 order-2 order-md-1"
+              data-aos="zoom-in"
+              data-aos-duration="1500">
+              <h1>Pregnancy</h1>
+              <p>
+
+                A gynecologist is a doctor who specializes in women’s
+                reproductive
+                health.
+
+                They diagnose and treat conditions related to the uterus,
+                ovaries,
+                and vagina.
+
+                Gynecologists provide care for menstrual problems, fertility
+                issues, and menopause.
+
+                They perform regular check-ups, Pap smears, and pelvic exams.
+
+                Many gynecologists also offer prenatal and postnatal care for
+                pregnant women.
+
+                Visiting a gynecologist regularly helps in early detection of
+                reproductive diseases.
+
+                They guide women on family planning and safe sexual health.
+
+              </p>
+              <button type="button">Learn More</button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <section>
+        <div class="appointment-section" data-aos="zoom-in"
+          data-aos-duration="1500">
+          <h2>Make an appointment</h2>
+          <div class="row align-items-center">
+
+            <div class="col-md-4 mb-4 mb-md-0">
+              <div class="doctor-card">
+                <img src="IMG/04 (1).png" alt="Doctor Image">
+                <h5>Dr George Abdreás Pompeia</h5>
+                <p>Specialist cardiologue</p>
+              </div>
+            </div>
+
+            <div class="col-md-8">
+              <form>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <input type="text" class="form-control"
+                      placeholder="Your Name">
+                  </div>
+                  <div class="col-md-6">
+                    <select class="form-select">
+                      <option>Your Gender</option>
+                      <option>Male</option>
+                      <option>Female</option>
+                      <option>Other</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <input type="email" class="form-control"
+                      placeholder="Your Email">
+                  </div>
+                  <div class="col-md-6">
+                    <input type="date" class="form-control">
+                  </div>
+                  <div class="col-md-6">
+                    <select class="form-select">
+                      <option>Doctor Name</option>
+                      <option>Dr George Abdreás Pompeia</option>
+                      <option>Dr Maria Jansen</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <select class="form-select">
+                      <option>Department</option>
+                      <option>Cardiology</option>
+                      <option>Neurology</option>
+                      <option>Orthopedics</option>
+                    </select>
+                  </div>
+                  <div class="col-12 text-center mt-3">
+                    <button type="submit" class="btn btn-appointment">Make
+                      Appointment</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-lg-3 col-md-6">
+              <img src="./IMG/logo.png" alt="Logo" class="mb-3"
+                width="150" />
+              <ul class="list-unstyled">
+                <li><i class="fa-solid fa-envelope"></i>
+                  fortis@gmail.com</li>
+                <li><i class="fa-solid fa-phone"></i> +230 437
+                  4438</li>
+                <li>
+                  <i class="fa-solid fa-location-dot"></i>
+                  Gladstone, Rose hill
+                </li>
+              </ul>
+              <div class="d-flex gap-3">
+                <a href="#"><i
+                    class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i
+                    class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i
+                    class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i
+                    class="fa-brands fa-instagram"></i></a>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <h5>Talk to us</h5>
+              <ul class="list-unstyled">
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Registration</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+              </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <h5>Support</h5>
+              <ul class="list-unstyled">
+                <li><a href="#">Documentation</a></li>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Conditions</a></li>
+              </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <h5>Newsletter</h5>
+              <p>Get our offers & News in your inbox</p>
+              <div class="newsletter d-flex">
+                <input type="email" placeholder="Enter email" />
+                <button>Subscribe</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>
+              © Copyright 2019 Moristan - Made with
+              <i class="fa-solid fa-heart text-danger"></i> by
+              Ashish
+            </p>
+          </div>
+        </div>
+      </footer>
+      <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+      <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+      <script>
+  AOS.init();
+</script>
+      <script src="index.js"></script>
+    </body>
+  </html>

@@ -1,0 +1,661 @@
+
+.hero-wrap {
+  padding: 40px 0;
+}
+.hero {
+  position: relative;
+  height: 540px;
+  overflow: hidden;
+  display: block;
+}
+
+.left-numbers {
+  position: absolute;
+  left: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 30;
+  gap: 12px;
+  pointer-events: auto;
+}
+#numsWrap{
+  background-color:#f16b6b91;
+  box-shadow: none;
+  text-shadow: none;
+  height: 100%;
+  border-radius: 20px;
+  padding: 50px 0;
+}
+.left-numbers .num {
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+  line-height: 1;
+  padding: 8px 4px;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.25s;
+  opacity: 0.5;
+}
+
+.left-numbers .num.active {
+  opacity: 1;
+  /* color: rgba(255, 255, 255, 1); */
+}
+
+.left-numbers .num.active {
+  opacity: 1;
+  color: #083b6e;
+  font-weight: 700;
+  transform: translateX(-2px);
+}
+
+/* SLIDES container (fills hero) */
+.slides-wrap {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  overflow: visible;
+}
+
+/* Each slide is absolute and full width/height */
+.slide {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  transition: all 0.75s cubic-bezier(0.22, 0.9, 0.15, 1);
+  will-change: left, transform, opacity;
+  padding: 0 48px;
+}
+
+/* active / prev states */
+.slide.active {
+  left: 0;
+  z-index: 20;
+}
+.slide.prev {
+  left: -100%;
+  z-index: 10;
+}
+
+/* Slide content row (Bootstrap-ish) */
+.slide .row {
+  width: 100%;
+  margin: 0;
+}
+
+/* Left content (text) */
+.slide .content-col {
+  position: relative;
+  z-index: 20;
+  padding-left: 120px;
+  padding-right: 30px;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(6px);
+  /* box-shadow: inset 0 0 45px 0; */
+  border-radius: 40px;
+}
+
+.content-box {
+  max-width: 560px;
+}
+.content-box h1 {
+  font-size: 72px;
+  line-height: 0.95;
+  margin: 0 0 18px 0;
+  color: #2176bc;
+  letter-spacing: -1px;
+}
+.content-box p {
+  color: #2176bc;
+  margin-bottom: 22px;
+  max-width: 520px;
+  font-size: 15px;
+}
+
+/* Appointment button */
+.btn-appoint {
+  background: #f16b6b;
+  border: 0;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 28px;
+  box-shadow: 0 8px 32px rgba(241, 107, 107, 0.12);
+}
+
+/* Right image column */
+.slide .image-col {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  border-left: 3px solid rgba(255, 255, 255, 0.3);
+  box-shadow: inset 15px 0 20px -10px rgba(255, 255, 255, 0.3);
+  border-radius: 30px;
+  /* image hug right edge */
+}
+.slide .hero-img {
+  width: 100%; /* image takes ~78% of whole hero width like screenshot */
+  height: 100%; /* slight top+bottom breathing room */
+  object-fit: cover;
+  border-radius: 28px;
+  margin-left: -60px; /* NEGATIVE LEFT to push image under text (creates overlap) */
+  transform-origin: center center;
+  transition: transform 0.7s ease;
+  display: block; /* inner glow from left */
+  margin-left: 20px;
+}
+
+/* When sliding in, slightly scale up for subtle motion */
+.slide.active .hero-img {
+  transform: translateX(0) scale(1);
+}
+.slide.prev .hero-img {
+  transform: translateX(-6%) scale(0.98);
+}
+
+.shadow-lg{
+  box-shadow: none !important;
+}
+/* Service Cards */
+.service-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 40px 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.03);
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+}
+
+.service-card .icon-circle {
+  background: #f4f7fc;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+}
+
+.service-card img {
+  width: 45px;
+  height: 45px;
+}
+
+.service-card h5 {
+  color: #444;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 0;
+}/* MOBILE (max 600px) */
+@media (max-width:600px){
+  .hero{
+    height:auto;
+    padding-bottom:60px;
+  }
+  .slide{
+    position:relative;
+    flex-direction:column;
+    padding:0 20px;
+    display:none;
+  }
+  .slide.active{
+    display:flex;
+  }
+  .slide .content-col{
+    width:100%;
+    padding:20px;
+    border-radius:20px;
+    margin-bottom:20px;
+  }
+  .slide .image-col{
+    width:100%;
+    border-left:none;
+    box-shadow:none;
+  }
+  .slide .hero-img{
+    width:100%;
+    height:260px;
+    margin-left:0;
+    border-radius:20px;
+    object-fit:cover;
+  }
+  .slide .prev{
+    display: flex;
+    justify-content: space-between;
+  }
+  .left-numbers{
+    display:flex;
+    position:relative;
+    top:auto;
+    left:auto;
+    transform:none;
+    margin-bottom:20px;
+    gap:20px;
+    justify-content:center;
+  }
+}
+/* TABLET (600px - 1000px) */
+@media (min-width:600px) and (max-width:1000px){
+  .hero{
+    height:450px;
+  }
+
+  .slide{
+    display:none;
+  }
+  .slide.active{
+    display:flex;
+  }
+  #numsWrap{
+    display: none !important;
+    box-shadow: none;
+  text-shadow: none;
+  padding: 0px;
+    /* background-color: none; */
+  }
+  .content-box h1{
+    font-size:48px;
+
+  }
+  .content-box p{
+    font-size:14px;
+  }
+}
+
+/* ALL SMALL DEVICES (max 992px) general slider fix */
+@media (max-width:992px){
+  .slide{
+    left:0 !important;
+    opacity:1 !important;
+    transform:none !important;
+    transition:none !important;
+  }
+}
+
+
+@media (min-width: 1000px) {
+        nav {
+        padding: none !important;
+    }
+    .shadow-lg {
+    box-shadow: none !important;
+}
+}
+           #bgimg{
+             background-image: url(IMG/breadcrumb-bg\ \(2\).png);
+             padding-top: 90px;      
+             padding-bottom: 90px;
+             margin-bottom: 100px;
+            }
+  .contact-section {
+      max-width: 1100px;
+      margin: 60px auto;
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .contact-image {
+      flex: 1;
+      text-align: center;
+    }
+
+    .contact-image img {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .contact-content {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .contact-content h4 {
+      color: #0f2b5c;
+      font-weight: 600;
+      margin-bottom: 15px;
+      position: relative;
+    }
+
+    .contact-content h4::after {
+      content: '';
+      width: 40px;
+      height: 3px;
+      background-color: #ff7f7f;
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      border-radius: 2px;
+    }
+
+    .contact-content p {
+      margin: 5px 0;
+      color: #444;
+    }
+
+    .contact-form {
+      margin-top: 40px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      background-color: #e9eef1;
+      border: none;
+      border-radius: 25px;
+      padding: 12px 20px;
+      width: 100%;
+      margin-bottom: 15px;
+    }
+
+    .contact-form textarea {
+      height: 120px;
+      resize: none;
+    }
+
+    .btn-send {
+      background-color: #ff7f7f;
+      color: #fff;
+      border: none;
+      border-radius: 25px;
+      padding: 10px 30px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .btn-send:hover {
+      background-color: #ff6161;
+    }
+
+    @media (max-width: 768px) {
+      .contact-section {
+        flex-direction: column;
+        text-align: center;
+      }
+      .contact-content h4::after {
+        left: 50%;
+        transform: translateX(-50%);
+      }
+    }
+
+          #bgimg{
+             background-image: url(IMG/breadcrumb-bg\ \(2\).png);
+             padding-top: 90px;
+             padding-bottom: 90px;
+             margin-bottom: 100px;
+            }
+            .heading-ser{
+                color:#003367;
+            }
+            .ser-home a{
+            color: gray;
+            }
+            .ser-home :hover{
+                color: #ff8686;
+            }
+             .ser-neuro{
+                margin-bottom: 100px;
+             }
+            .ser-neuro h1{
+               color:#003367;
+               padding-bottom: 20px;
+            }
+            .ser-neuro p{
+                color: gray;
+                 padding-bottom: 20px;
+                 font-size: 20px;
+
+            }
+            
+            .ser-neuro button{
+                font-size: 18px;
+            width: 200px;
+            height: 55px;
+            color: white;
+           background-color:rgba(255, 134, 134, 0.9);
+          box-shadow: rgba(204, 102, 102, 0.9) 0px 5px 15px;
+           border: none;
+           border-radius: 50px;
+        }
+      
+
+          .appointment-section {
+      max-width: 1100px;
+      margin: 60px auto;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      padding: 40px;
+    }
+
+    .appointment-section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #0f2b5c;
+      font-weight: 600;
+    }
+
+    .doctor-card {
+      border: none;
+      border-radius: 15px;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .doctor-card img {
+      border-radius: 15px;
+      width: 100%;
+      height: auto;
+    }
+
+    .doctor-card h5 {
+      margin-top: 15px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .doctor-card p {
+      color: #777;
+      margin: 0;
+    }
+
+    .form-control, .form-select {
+      background-color: #e9eef1;
+      border: none;
+      border-radius: 25px;
+      padding: 12px 20px;
+    }
+
+    .btn-appointment {
+      background-color: #ff7f7f;
+      border: none;
+      border-radius: 25px;
+      padding: 12px 40px;
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .btn-appointment:hover {
+      background-color: #ff6161;
+    }
+    .appointment-section {
+  max-width: 1100px;
+  margin: 60px auto;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding: 40px;
+}
+
+.appointment-section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #0f2b5c !important;
+  font-weight: 600;
+}
+
+.doctor-card {
+  border: none;
+  border-radius: 15px;
+  text-align: center;
+  padding: 20px;
+}
+
+.doctor-card img {
+  border-radius: 15px;
+  width: 100%;
+  height: auto;
+}
+
+.doctor-card h5 {
+  margin-top: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+.doctor-card p {
+  color: #777;
+  margin: 0;
+}
+
+.form-control,
+.form-select {
+  background-color: #e9eef1;
+  outline: none !important;
+  border: none;
+  border-radius: 25px !important;
+  padding: 12px 20px;
+}
+
+.btn-appointment {
+  background-color: #ff7f7f !important;
+  border: none;
+  border-radius: 25px !important;
+  padding: 12px 40px;
+  color: #fff !important;
+  transition: 0.3s;
+}
+
+.btn-appointment:hover {
+  background-color: white !important;
+  color: #ff7b7b !important;
+  border: 1px solid #ff7b7b !important;
+}
+/* Statistics start */
+.statistics-section {
+  padding: 100px 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 4px;
+  background: #ff6f6f;
+  margin: 10px auto 0;
+  border-radius: 10px;
+}
+
+.content-box {
+  max-width: 500px;
+}
+
+.content-box h3 {
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.content-box p {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 25px;
+  line-height: 1.7;
+}
+
+.btn-learn {
+  background-color: #ff8585;
+  color: white;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 50px;
+  transition: 0.3s;
+  box-shadow: 0 6px 15px rgba(255, 133, 133, 0.4);
+}
+
+.btn-learn:hover {
+  background-color: white;
+}
+
+.progress-container {
+  background-color: #f7f9fb;
+  border-radius: 50px;
+  padding: 12px 30px;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-label {
+  font-weight: 600;
+  position: relative;
+  z-index: 2;
+}
+
+.progress-percentage {
+  color: #ff6f6f;
+  font-weight: 600;
+  position: absolute;
+  right: 30px;
+  top: 12px;
+  z-index: 2;
+}
+
+.progress-bar-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: linear-gradient(90deg, #ffb3b3, #ff6f6f);
+  border-radius: 50px;
+  width: 0%;
+  transition: width 1.5s ease-in-out;
+  opacity: 0.3;
+}
+#search-btn{
+ margin-left:40px;
+}
